@@ -1,64 +1,103 @@
-👋 Hi, I'm Prashant Mishra
-🎯 Aspiring Full Stack Web Developer | 💻 Passionate about building user-focused web applications
-📍 Based in Delhi, India
+# 👋 Hi, I'm Raza Razvi  
 
-🚀 About Me
-I’m a Full Stack Web Developer passionate about crafting scalable, responsive, and user-friendly web solutions.
-I have completed my Diploma in Electronics Engineering from Ambedkar DSEU Shakarpur Campus-I, New Delhi, and I’m currently sharpening my web development skills at Masai School’s Full Stack Web Development program.
+🎯 Aspiring Full Stack Web Developer | 💻 Passionate about building user-focused web applications  
+📍 Based in Amravati, Maharashtra, India  
 
-My goal is to become an industry-ready developer who builds meaningful digital experiences and innovative web applications.
+---
 
-🧠 Tech Stack
-Frontend:
-⚡ React.js • JavaScript (ES6+) • TypeScript • HTML5 • CSS3 • TailwindCSS • Redux
+## 🚀 About Me  
 
-Backend:
-🧩 Node.js • Express.js • RESTful APIs
+I’m a Full Stack Web Developer passionate about crafting scalable, responsive, and user-friendly web solutions.  
 
-Database:
-🗄️ MongoDB • MySQL
+I have completed my **MCA from Prof. Ram Meghe Institute of Technology & Research, Amravati**, and I’m currently sharpening my web development skills at **Masai School’s Full Stack Web Development program**.  
 
-Cloud & Tools:
-☁️ AWS • Firebase • Git • GitHub • VS Code
+My goal is to become an industry-ready developer who builds meaningful digital experiences and innovative web applications.  
 
-Other Concepts:
-🧠 Data Structures & Algorithms • OOP • SDLC • System Design • Agile
+---
 
-💼 Featured Project
-🏠 Tenant-Landlord Communication Platform
-📍 Live Demo: https://teal-muffin-1306c3.netlify.app/
-📦 GitHub Repo: Tenant-Landlord Communication Platform
+## 🧠 Tech Stack  
 
-A comprehensive Full Stack-inspired frontend platform that simplifies communication between tenants and landlords with features like:
+### 🎨 Frontend  
+⚡ React.js • JavaScript (ES6+) • TypeScript • HTML5 • CSS3 • TailwindCSS • Redux  
 
-Maintenance Request System 🧰
-Real-Time Chat 💬
-Rent Payment Tracker 💸
-Notifications & Profile Management 🔔
-Responsive UI using React + TailwindCSS
-🛠️ Built with React 19, Vite, TailwindCSS, Lucide Icons, and LocalStorage.
+### 🧩 Backend  
+Node.js • Express.js • RESTful APIs  
 
-🧩 Other Projects
-Project	Description	Live Demo
-🍳 Recipe Sharing Platform	A web app for sharing, liking, and managing recipes using React + API integration.	View Live
-🛍️ ShopEase	Responsive shopping app using FakeStore API.	View Live
-💡 Smart Vacuum Robot	Arduino-based IoT project for autonomous cleaning.	—
-📚 Currently Learning
-Advanced React (Hooks, Context, Optimization)
-TypeScript in React
-Node.js + Express Backend Development
-MongoDB and Database Integration
-System Design Fundamentals
-🤝 Connect with Me
-💼 LinkedIn: www.linkedin.com/in/prashant-mishra-635840258
-💻 GitHub: github.com/Prashan608
-📧 Email: prashantmish932@gmail.com
+### 🗄️ Database  
+MongoDB • MySQL  
 
-🏆 GitHub Stats
-Prashant's GitHub Stats
-Top Languages
+### ☁️ Cloud & Tools  
+AWS • Firebase • Git • GitHub • VS Code  
 
-💬 Quote I Believe In
-“The only way to do great work is to love what you do.” – Steve Jobs
+### 🧠 Other Concepts  
+Data Structures & Algorithms • OOP • SDLC • System Design • Agile  
 
-👨‍💻 Built ❤️ by Prashant Mishra
+---
+
+## 💼 Featured Projects  
+
+### 🚗 Quick Cars – Car Rental Platform  
+
+📍 **Live Demo:** http://quickcars.netlify.app/  
+
+A modern car rental web platform that allows users to browse, book, and manage rental cars seamlessly.  
+
+**Features:**  
+- 🚘 Car Listing & Filtering  
+- 🔍 Advanced Search  
+- 📅 Booking System  
+- 📱 Fully Responsive UI  
+
+**Tech Stack:** React, TailwindCSS, JavaScript, REST APIs  
+
+---
+
+### 🤝 Volunteers Connect – Volunteer Management Platform  
+
+📍 **Live Demo:** https://volunteerconections.netlify.app/  
+
+A platform designed to connect volunteers with NGOs and organizations for social impact initiatives.  
+
+**Features:**  
+- 🧑‍🤝‍🧑 Volunteer Registration  
+- 🏢 NGO Event Listings  
+- 📆 Event Management  
+- 🔔 Notifications  
+
+**Tech Stack:** React, TailwindCSS, JavaScript  
+
+---
+
+## 📚 Currently Learning  
+
+- Advanced React (Hooks, Context, Optimization)  
+- TypeScript in React  
+- Node.js + Express Backend Development  
+- MongoDB & Database Integration  
+- System Design Fundamentals  
+
+---
+
+## 🤝 Connect with Me  
+
+📞 **Phone:** 9284919225  
+💼 **LinkedIn:** https://www.linkedin.com/in/raza-razvi-11416b27b/  
+💻 **GitHub:** https://github.com/razamohiuddin  
+
+---
+
+## 🏆 GitHub Stats  
+
+![Raza's GitHub Stats](https://github-readme-stats.vercel.app/api?username=razamohiuddin&show_icons=true&theme=radical)  
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=razamohiuddin&layout=compact&theme=radical)  
+
+---
+
+## 💬 Quote I Believe In  
+
+> “The only way to do great work is to love what you do.” – Steve Jobs  
+
+---
+
+### 👨‍💻 Built with ❤️ by **Raza Razvi**
